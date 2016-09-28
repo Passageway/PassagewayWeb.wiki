@@ -1,14 +1,12 @@
 Here is how you initially set the web app up to run and test.
 
-1. make a folder somewhere and clone this repository with the following command. We will use Passageway as an example for the name.  
+1. make a folder somewhere and clone this repository with the following command. Then go to that directory. We will use Passageway as an example for the name.  
 ```bash
 mkdir Passageway 
 cd Passageway   
 git clone https://github.com/Passageway/PassagewayWeb.git
+cd Passageway
 ```  
-
-2. Then go to that directory:  
-`cd Passageway`
 
 3. Then you need to install nodejs with the two following commands  
 `sudo apt-get upgrade`
