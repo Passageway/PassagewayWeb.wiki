@@ -2,8 +2,8 @@ Here is how you initially set the web app up to run and test.
 
 make a folder somewhere and clone this repository with the following command. We will use Passageway as an example for the name.  
 `mkdir Passageway
-cd Passageway
-git clone https://github.com/Passageway/PassagewayWeb.git`
+ cd Passageway
+ git clone https://github.com/Passageway/PassagewayWeb.git`
 
 Then go to that directory:  
 `cd Passageway`
